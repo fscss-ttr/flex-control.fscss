@@ -17,7 +17,7 @@ flex-control is implemented entirely in FSCSS, following the same **FSCSS librar
 Include FSCSS v1.1.24 or higher, then import **flex-control** via `@import`:
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/fscss@1.2.0/runtime.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/fscss@1.2.4/runtime.min.js" defer></script>
 ```
 
 This (better)
@@ -125,7 +125,7 @@ This expands to:
 ## Example
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/fscss@1.2.0/runtime.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/fscss@1.2.4/runtime.min.js" defer></script>
 <style>
 @import(exec(*) from flex-control)
 
