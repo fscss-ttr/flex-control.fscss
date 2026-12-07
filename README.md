@@ -11,25 +11,31 @@
 * **Edge cases:** `flex-inline` for inline-flex, `flex-stretch`, `flex-start`, and `flex-end`.
 
 flex-control is implemented entirely in FSCSS, following the same **FSCSS library logic** as libraries like [st-core](https://github.com/fscss-ttr/st-core.fscss).
+> Some features are available now as native fscss shorthands properties in fscss 1.2.5+
 
 ## Installation
 
 Include FSCSS v1.1.24 or higher, then import **flex-control** via `@import`:
 
+```bash
+npm install -g fscss
+```
+Or cdn for testing:
 ```html
-<script src="https://cdn.jsdelivr.net/npm/fscss@1.2.4/runtime.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/fscss@1.2.6/runtime.min.js" defer></script>
 ```
 
-This (better)
 
-```
-@import(exec(_init flex-control))
-```
 
-Or this
+This (modern):
 
-```
+```css
 @import((*) from flex-control)
+```
+Legacy (older versions) 
+
+```css
+@import(exec(_init flex-control))
 ```
 
 The library supports FSCSS **1.1.24+**. Once imported, all `flex-*` macros are available in your stylesheet.
@@ -125,7 +131,7 @@ This expands to:
 ## Example
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/fscss@1.2.4/runtime.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/fscss@1.2.6/runtime.min.js" defer></script>
 <style>
 @import(exec(*) from flex-control)
 
